@@ -1,68 +1,52 @@
-<section class="contactSection">
-      <div class="container flex space-between">
-        <div class="flex-row">
-          <img src="images/CV1.jpg" alt="" />
-          <div class="flex-column">
-            <h1>Oleksandr <br /><span class="coloredText lead">Lukhanin</span></h1>
-            <p>React/.NET developer</p>
-          </div>
-        </div>
-        <table class="contactTable">
-          <tr>
-            <td><i class="fas fa-envelope-open-text"></i></td>
-            <td><em>email</em></td>
-            <td><a href="mailto:oleksandr.lukhanin@gmail.com">oleksandr.lukhanin@gmail.com</a></td>
-          </tr>
-          <!-- <tr>
-            <td><i class="fas fa-phone-square-alt"></i></td>
-            <td><em>phone</em></td>
-            <td><a href="tel:+380634195826">+380 63 419 58 26</a></td>
-          </tr> -->
-          <tr>
-            <td><i class="fab fa-telegram"></i></td>
-            <td><em>telegram</em></td>
-            <td><a href="https://t.me/Xander_UZZZER" target="_blank">Xander_UZZZER</a></td>
-          </tr>
-          <!-- <tr>
-            <td><i class="fab fa-viber"></i></td>
-            <td><em>viber</em></td>
-            <td><a href="viber://chat?number=%2B380634195826">+380 63 419 58 26</a></td>
-          </tr> -->
-          <tr>
-            <td><i class="fa-solid fa-user-group"></i></td>
-            <td><em>teams</em></td>
-            <td>
-              <a href="https://teams.microsoft.com/l/chat/0/0?users=oleksandr.lukhanin@gmail.com"
-                >oleksandr.lukhanin@gmail.com</a
-              >
-            </td>
-          </tr>
-          <tr>
-            <td><i class="fab fa-linkedin"></i></td>
-            <td><em>linkedin</em></td>
-            <td>
-              <a href="https://www.linkedin.com/in/oleksandr-lukhanin/" target="_blank"
-                >linkedin.com/in/oleksandr-lukhanin</a
-              >
-            </td>
-          </tr>
-          <tr>
-            <td><i class="fab fa-github"></i></td>
-            <td><em>github</em></td>
-            <td><a href="https://github.com/OleksandrLukhanin" target="_blank">github.com/OleksandrLukhanin</a></td>
-          </tr>
-          <tr>
-            <td><i class="fas fa-map-marker-alt"></i></td>
-            <td><em>address</em></td>
-            <td>Kharkiv, Ukraine</td>
-          </tr>
-          <tr>
-            <td><i class="far fa-file-pdf"></i></td>
-            <td><em>PDF</em></td>
-            <td>
-              <a href="./files/CV_React_Developer_Lukhanin_Mar2026.pdf" download="">Download PDF version of CV</a>
-            </td>
-          </tr>
-        </table>
-      </div>
-    </section>
+<div align="center">
+
+# Oleksandr Lukhanin
+### React / .NET Developer
+
+---
+
+<table align="center">
+  <tr>
+    <td align="center" width="200">
+      <img src="https://github.com/OleksandrLukhanin.png" width="150" style="border-radius: 50%;" alt="Profile Picture" />
+    </td>
+    <td>
+      <table>
+        <tr>
+          <td><b>📍 Address</b></td>
+          <td>Kharkiv, Ukraine</td>
+        </tr>
+        <tr>
+          <td><b>🔗 LinkedIn</b></td>
+          <td><a href="https://www.linkedin.com/in/oleksandr-lukhanin/">linkedin.com/in/oleksandr-lukhanin</a></td>
+        </tr>
+        <tr>
+          <td><b>✈️ Telegram</b></td>
+          <td><a href="https://t.me/Xander_UZZZER">@Xander_UZZZER</a></td>
+        </tr>
+        <tr>
+          <td><b>📧 Email</b></td>
+          <td><a href="mailto:oleksandr.lukhanin@gmail.com">oleksandr.lukhanin@gmail.com</a></td>
+        </tr>
+        <tr>
+          <td><b>💬 Teams</b></td>
+          <td><a href="https://teams.microsoft.com/l/chat/0/0?users=oleksandr.lukhanin@gmail.com">oleksandr.lukhanin@gmail.com</a></td>
+        </tr>
+        <tr>
+          <td><b>📄 Resume</b></td>
+          <td><a href="https://github.com/XanderUZZZER/CV/raw/master/files/CV_React_Developer_Lukhanin_Mar2026.pdf"><b>Download PDF Version</b></a></td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+**Fullstack Developer** with **5+ years** of commercial experience specializing in the **React and Redux** ecosystem and modern JavaScript (ES6+), with solid hands-on experience in **ASP.NET Core** and **EF Core**.
+
+Experienced in building scalable end-to-end web applications, including secure authentication systems **(JWT, refresh tokens)**, RESTful APIs, complex data-driven dashboards, and real-time data streaming via WebSockets. Proven ability to modernize legacy systems **(migration to .NET 8, transition to Vite)**, implement containerized environments **(Docker + Mac OS)**, and align business goals with technical implementation.
+
+Focused on clean architecture, performance optimization, and delivering maintainable, high-quality code in production environments.
+
+---
