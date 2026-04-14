@@ -27,14 +27,10 @@
         <tr>
           <td><b>📧 Email</b></td>
           <td><a href="mailto:oleksandr.lukhanin@gmail.com">oleksandr.lukhanin@gmail.com</a></td>
-        </tr>
-        <tr>
-          <td><b>💬 Teams</b></td>
-          <td><a href="https://teams.microsoft.com/l/chat/0/0?users=oleksandr.lukhanin@gmail.com">oleksandr.lukhanin@gmail.com</a></td>
-        </tr>
+        </tr>        
         <tr>
           <td><b>📄 Resume</b></td>
-          <td><a href="https://github.com/XanderUZZZER/CV/raw/master/files/CV_React_Developer_Lukhanin_Mar2026.pdf"><b>Download PDF Version</b></a></td>
+          <td><a href="https://github.com/XanderUZZZER/CV/raw/master/files/CV_React_Developer_Lukhanin.pdf"><b>Download PDF Version</b></a></td>
         </tr>
       </table>
     </td>
@@ -43,10 +39,6 @@
 
 </div>
 
-**Fullstack Developer** with **5+ years** of commercial experience specializing in the **React and Redux** ecosystem and modern JavaScript (ES6+), with solid hands-on experience in **ASP.NET Core** and **EF Core**.
-
-Experienced in building scalable end-to-end web applications, including secure authentication systems **(JWT, refresh tokens)**, RESTful APIs, complex data-driven dashboards, and real-time data streaming via WebSockets. Proven ability to modernize legacy systems **(migration to .NET 8, transition to Vite)**, implement containerized environments **(Docker + Mac OS)**, and align business goals with technical implementation.
-
-Focused on clean architecture, performance optimization, and delivering maintainable, high-quality code in production environments.
+**Fullstack Developer** with **5+ years of experience** specializing in **React and .NET**. Experienced in building scalable web applications, data-driven dashboards, and secure authentication systems. Focused on clean architecture, performance optimization, and real-time solutions using WebSockets
 
 ---
