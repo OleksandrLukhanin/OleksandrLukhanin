@@ -30,7 +30,7 @@
         </tr>        
         <tr>
           <td><b>📄 Resume</b></td>
-          <td><a href="https://github.com/XanderUZZZER/CV/raw/master/files/CV_React_Developer_Lukhanin.pdf"><b>Download PDF Version</b></a></td>
+          <td><a href="https://github.com/XanderUZZZER/CV/raw/master/files/CV_Lukhanin.pdf"><b>Download PDF Version</b></a></td>
         </tr>
       </table>
     </td>
